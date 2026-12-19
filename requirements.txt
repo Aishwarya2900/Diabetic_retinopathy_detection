@@ -2,8 +2,6 @@
 streamlit
 tensorflow
 numpy
-pillow
 pandas
-scikit-learn
-matplotlib
-seaborn
+Pillow
+huggingface_hub
